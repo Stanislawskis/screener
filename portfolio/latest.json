@@ -1,21 +1,21 @@
 {
-  "ok": true,
+  "ok": false,
   "apiVersion": "1.4.8.8-gf-batch60-fault-isolation",
-  "snapshotAt": "2026-12-08T07:54:38.609Z",
-  "localTime": "2026-12-08 08:54:38",
+  "snapshotAt": "2026-12-08T08:24:38.221Z",
+  "localTime": "2026-12-08 09:24:38",
   "sourceSheet": "PORTFOLIO",
   "quoteTimePolicy": "quoteAt from matching PORTFOLIO timestamp or LIVE.TRADE_TIME only when quoted price matches; never snapshotAt",
   "positionChanged": false,
   "positionHash": "2e245a9d8e8381aacecc0352ee2e9aa250c144d326237da3a960cd112d0fc6af",
-  "valuationHash": "7b4f07cdc95d7b206860bab2925b3f8a6d642ea75d461a7728172e19aeed122f",
+  "valuationHash": "05ac6e828608da32739f16b423e77a9b0efe53488e320511aca9a49eacf43749",
   "positionCount": 14,
   "accounts": {
     "PLN": {
       "currencies": {
         "PLN": {
-          "positionsValue": 2596.4130000000005,
+          "positionsValue": 2601.8436000000006,
           "cash": 13.1,
-          "totalValue": 2609.5130000000004,
+          "totalValue": 2614.9436000000005,
           "positionCount": 5,
           "positionsValueComplete": true,
           "complete": true
@@ -25,9 +25,9 @@
     "IKE": {
       "currencies": {
         "PLN": {
-          "positionsValue": 12327.155,
+          "positionsValue": 12336.19,
           "cash": 1883.87,
-          "totalValue": 14211.025000000001,
+          "totalValue": 14220.060000000001,
           "positionCount": 9,
           "positionsValueComplete": true,
           "complete": true
@@ -53,8 +53,10 @@
       "cost": 940.296,
       "pnl": -33.75599999999997,
       "pnlPct": -0.03589933382679494,
-      "dataQuality": "OK",
-      "issues": []
+      "dataQuality": "UNRESOLVED",
+      "issues": [
+        "QUOTE_TIME_OUTSIDE_60_MIN_WINDOW"
+      ]
     },
     {
       "account": "PLN",
@@ -62,17 +64,17 @@
       "currency": "PLN",
       "qty": 12,
       "avgPrice": 71.39,
-      "price": 69.74,
-      "quoteAt": "2026-12-07T16:01:43.000Z",
+      "price": 69.64,
+      "quoteAt": "2026-12-08T08:07:05.000Z",
       "quoteAtSource": "LIVE.TRADE_TIME",
       "quoteStatus": "UNVERIFIED",
-      "prevClose": 68.8,
+      "prevClose": 69.74,
       "prevCloseSource": "LIVE.CLOSEYEST",
-      "dayChangePct": 0.013662790697674287,
-      "marketValue": 836.8799999999999,
+      "dayChangePct": -0.0014338973329508509,
+      "marketValue": 835.6800000000001,
       "cost": 856.6800000000001,
-      "pnl": -19.800000000000182,
-      "pnlPct": -0.023112480739599595,
+      "pnl": -21,
+      "pnlPct": -0.02451323714805995,
       "dataQuality": "OK",
       "issues": []
     },
@@ -93,8 +95,10 @@
       "cost": 198,
       "pnl": 101.40000000000003,
       "pnlPct": 0.5121212121212123,
-      "dataQuality": "OK",
-      "issues": []
+      "dataQuality": "UNRESOLVED",
+      "issues": [
+        "QUOTE_TIME_OUTSIDE_60_MIN_WINDOW"
+      ]
     },
     {
       "account": "PLN",
@@ -113,8 +117,10 @@
       "cost": 83.2,
       "pnl": -4.799999999999997,
       "pnlPct": -0.057692307692307654,
-      "dataQuality": "OK",
-      "issues": []
+      "dataQuality": "UNRESOLVED",
+      "issues": [
+        "QUOTE_TIME_OUTSIDE_60_MIN_WINDOW"
+      ]
     },
     {
       "account": "PLN",
@@ -122,17 +128,17 @@
       "currency": "PLN",
       "qty": 2.2102,
       "avgPrice": 203.6,
-      "price": 215,
-      "quoteAt": "2026-12-07T16:04:03.000Z",
+      "price": 218,
+      "quoteAt": "2026-12-08T08:07:25.000Z",
       "quoteAtSource": "LIVE.TRADE_TIME",
       "quoteStatus": "UNVERIFIED",
-      "prevClose": 218.6,
+      "prevClose": 215,
       "prevCloseSource": "LIVE.CLOSEYEST",
-      "dayChangePct": -0.016468435498627643,
-      "marketValue": 475.193,
+      "dayChangePct": 0.013953488372093092,
+      "marketValue": 481.8236,
       "cost": 449.99672,
-      "pnl": 25.19628,
-      "pnlPct": 0.055992141453831044,
+      "pnl": 31.826880000000017,
+      "pnlPct": 0.07072691552062872,
       "dataQuality": "OK",
       "issues": []
     },
@@ -153,8 +159,10 @@
       "cost": 2651.04,
       "pnl": 162.36000000000013,
       "pnlPct": 0.0612438891906573,
-      "dataQuality": "OK",
-      "issues": []
+      "dataQuality": "UNRESOLVED",
+      "issues": [
+        "QUOTE_TIME_OUTSIDE_60_MIN_WINDOW"
+      ]
     },
     {
       "account": "IKE",
@@ -162,17 +170,17 @@
       "currency": "PLN",
       "qty": 57,
       "avgPrice": 12.644,
-      "price": 16.82,
-      "quoteAt": "2026-12-07T16:04:28.000Z",
+      "price": 16.95,
+      "quoteAt": "2026-12-08T08:08:00.000Z",
       "quoteAtSource": "LIVE.TRADE_TIME",
       "quoteStatus": "UNVERIFIED",
       "prevClose": 16.82,
       "prevCloseSource": "LIVE.CLOSEYEST",
-      "dayChangePct": 0,
-      "marketValue": 958.74,
+      "dayChangePct": 0.007728894173602896,
+      "marketValue": 966.15,
       "cost": 720.708,
-      "pnl": 238.03200000000004,
-      "pnlPct": 0.33027522935779824,
+      "pnl": 245.442,
+      "pnlPct": 0.3405567858272699,
       "dataQuality": "OK",
       "issues": []
     },
@@ -193,8 +201,10 @@
       "cost": 1168.575,
       "pnl": 609.425,
       "pnlPct": 0.521511242325054,
-      "dataQuality": "OK",
-      "issues": []
+      "dataQuality": "UNRESOLVED",
+      "issues": [
+        "QUOTE_TIME_OUTSIDE_60_MIN_WINDOW"
+      ]
     },
     {
       "account": "IKE",
@@ -202,17 +212,17 @@
       "currency": "PLN",
       "qty": 2.5,
       "avgPrice": 325.4,
-      "price": 248.85,
-      "quoteAt": "2026-12-07T16:04:26.000Z",
+      "price": 249.3,
+      "quoteAt": "2026-12-08T08:07:27.000Z",
       "quoteAtSource": "LIVE.TRADE_TIME",
       "quoteStatus": "UNVERIFIED",
       "prevClose": 248.85,
       "prevCloseSource": "LIVE.CLOSEYEST",
-      "dayChangePct": 0,
-      "marketValue": 622.125,
+      "dayChangePct": 0.001808318264014508,
+      "marketValue": 623.25,
       "cost": 813.5,
-      "pnl": -191.375,
-      "pnlPct": -0.23524892440073755,
+      "pnl": -190.25,
+      "pnlPct": -0.2338660110633067,
       "dataQuality": "OK",
       "issues": []
     },
@@ -222,17 +232,17 @@
       "currency": "PLN",
       "qty": 30,
       "avgPrice": 71.29,
-      "price": 69.74,
-      "quoteAt": "2026-12-07T16:01:43.000Z",
+      "price": 69.64,
+      "quoteAt": "2026-12-08T08:07:05.000Z",
       "quoteAtSource": "LIVE.TRADE_TIME",
       "quoteStatus": "UNVERIFIED",
-      "prevClose": 68.8,
+      "prevClose": 69.74,
       "prevCloseSource": "LIVE.CLOSEYEST",
-      "dayChangePct": 0.013662790697674287,
-      "marketValue": 2092.2,
+      "dayChangePct": -0.0014338973329508509,
+      "marketValue": 2089.2,
       "cost": 2138.7000000000003,
-      "pnl": -46.500000000000455,
-      "pnlPct": -0.021742179828868214,
+      "pnl": -49.500000000000455,
+      "pnlPct": -0.02314490110815002,
       "dataQuality": "OK",
       "issues": []
     },
@@ -253,8 +263,10 @@
       "cost": 733.8,
       "pnl": -63.360000000000014,
       "pnlPct": -0.08634505314799676,
-      "dataQuality": "OK",
-      "issues": []
+      "dataQuality": "UNRESOLVED",
+      "issues": [
+        "QUOTE_TIME_OUTSIDE_60_MIN_WINDOW"
+      ]
     },
     {
       "account": "IKE",
@@ -263,18 +275,20 @@
       "qty": 45,
       "avgPrice": 26.16,
       "price": 20.15,
-      "quoteAt": "2026-12-07T16:00:00.000Z",
+      "quoteAt": "2026-12-07T15:59:35.000Z",
       "quoteAtSource": "LIVE.TRADE_TIME",
       "quoteStatus": "UNVERIFIED",
-      "prevClose": 20,
+      "prevClose": 20.15,
       "prevCloseSource": "LIVE.CLOSEYEST",
-      "dayChangePct": 0.00749999999999984,
+      "dayChangePct": 0,
       "marketValue": 906.7499999999999,
       "cost": 1177.2,
       "pnl": -270.45000000000016,
       "pnlPct": -0.22974006116207965,
-      "dataQuality": "OK",
-      "issues": []
+      "dataQuality": "UNRESOLVED",
+      "issues": [
+        "QUOTE_TIME_OUTSIDE_60_MIN_WINDOW"
+      ]
     },
     {
       "account": "IKE",
@@ -282,17 +296,17 @@
       "currency": "PLN",
       "qty": 600,
       "avgPrice": 1.672,
-      "price": 1.09,
-      "quoteAt": "2026-12-07T15:59:52.000Z",
+      "price": 1.1,
+      "quoteAt": "2026-12-08T08:07:00.000Z",
       "quoteAtSource": "LIVE.TRADE_TIME",
       "quoteStatus": "UNVERIFIED",
       "prevClose": 1.09,
       "prevCloseSource": "LIVE.CLOSEYEST",
-      "dayChangePct": 0,
-      "marketValue": 654,
+      "dayChangePct": 0.00917431192660545,
+      "marketValue": 660,
       "cost": 1003.1999999999999,
-      "pnl": -349.19999999999993,
-      "pnlPct": -0.34808612440191383,
+      "pnl": -343.19999999999993,
+      "pnlPct": -0.3421052631578947,
       "dataQuality": "OK",
       "issues": []
     },
@@ -302,23 +316,73 @@
       "currency": "PLN",
       "qty": 50,
       "avgPrice": 34.31,
-      "price": 36.63,
-      "quoteAt": "2026-12-07T16:04:20.000Z",
+      "price": 36.58,
+      "quoteAt": "2026-12-08T08:08:06.000Z",
       "quoteAtSource": "LIVE.TRADE_TIME",
       "quoteStatus": "UNVERIFIED",
       "prevClose": 36.63,
       "prevCloseSource": "LIVE.CLOSEYEST",
-      "dayChangePct": 0,
-      "marketValue": 1831.5000000000002,
+      "dayChangePct": -0.0013650013650015058,
+      "marketValue": 1829,
       "cost": 1715.5,
-      "pnl": 116.00000000000023,
-      "pnlPct": 0.06761877003788996,
+      "pnl": 113.5,
+      "pnlPct": 0.06616146895948703,
       "dataQuality": "OK",
       "issues": []
     }
   ],
   "cashSource": "PORTFOLIO_CASH",
-  "problems": [],
+  "problems": [
+    {
+      "account": "PLN",
+      "ticker": "ASB",
+      "issues": [
+        "QUOTE_TIME_OUTSIDE_60_MIN_WINDOW"
+      ]
+    },
+    {
+      "account": "PLN",
+      "ticker": "WAS",
+      "issues": [
+        "QUOTE_TIME_OUTSIDE_60_MIN_WINDOW"
+      ]
+    },
+    {
+      "account": "PLN",
+      "ticker": "ART",
+      "issues": [
+        "QUOTE_TIME_OUTSIDE_60_MIN_WINDOW"
+      ]
+    },
+    {
+      "account": "IKE",
+      "ticker": "ASB",
+      "issues": [
+        "QUOTE_TIME_OUTSIDE_60_MIN_WINDOW"
+      ]
+    },
+    {
+      "account": "IKE",
+      "ticker": "ALE",
+      "issues": [
+        "QUOTE_TIME_OUTSIDE_60_MIN_WINDOW"
+      ]
+    },
+    {
+      "account": "IKE",
+      "ticker": "PKO",
+      "issues": [
+        "QUOTE_TIME_OUTSIDE_60_MIN_WINDOW"
+      ]
+    },
+    {
+      "account": "IKE",
+      "ticker": "MDG",
+      "issues": [
+        "QUOTE_TIME_OUTSIDE_60_MIN_WINDOW"
+      ]
+    }
+  ],
   "sheetSnapshot": {
     "headers": [
       "ACCOUNT",
@@ -350,7 +414,7 @@
         "COST": "1 168,58 zł",
         "P/L": "609,43 zł",
         "P/L_%": "52,15%",
-        "PORTFOLIO_WEIGHT": "14,42%",
+        "PORTFOLIO_WEIGHT": "14,41%",
         "THESIS": "",
         "HORIZON": "",
         "MAX_WEIGHT": "",
@@ -368,7 +432,7 @@
         "COST": "2 651,04 zł",
         "P/L": "162,36 zł",
         "P/L_%": "6,12%",
-        "PORTFOLIO_WEIGHT": "22,82%",
+        "PORTFOLIO_WEIGHT": "22,81%",
         "THESIS": "",
         "HORIZON": "",
         "MAX_WEIGHT": "",
@@ -381,12 +445,12 @@
         "QTY": "50",
         "AVG_PRICE": "34,31 zł",
         "CURRENCY": "PLN",
-        "CURRENT_PRICE": "36,63 zł",
-        "POSITION_VALUE": "1 831,50 zł",
+        "CURRENT_PRICE": "36,58 zł",
+        "POSITION_VALUE": "1 829,00 zł",
         "COST": "1 715,50 zł",
-        "P/L": "116,00 zł",
-        "P/L_%": "6,76%",
-        "PORTFOLIO_WEIGHT": "14,86%",
+        "P/L": "113,50 zł",
+        "P/L_%": "6,62%",
+        "PORTFOLIO_WEIGHT": "14,83%",
         "THESIS": "",
         "HORIZON": "",
         "MAX_WEIGHT": "",
@@ -399,11 +463,11 @@
         "QTY": "2,5",
         "AVG_PRICE": "325,40 zł",
         "CURRENCY": "PLN",
-        "CURRENT_PRICE": "248,85 zł",
-        "POSITION_VALUE": "622,13 zł",
+        "CURRENT_PRICE": "249,30 zł",
+        "POSITION_VALUE": "623,25 zł",
         "COST": "813,50 zł",
-        "P/L": "-191,38 zł",
-        "P/L_%": "-23,52%",
+        "P/L": "-190,25 zł",
+        "P/L_%": "-23,39%",
         "PORTFOLIO_WEIGHT": "5,05%",
         "THESIS": "",
         "HORIZON": "",
@@ -422,7 +486,7 @@
         "COST": "1 177,20 zł",
         "P/L": "-270,45 zł",
         "P/L_%": "-22,97%",
-        "PORTFOLIO_WEIGHT": "7,36%",
+        "PORTFOLIO_WEIGHT": "7,35%",
         "THESIS": "",
         "HORIZON": "",
         "MAX_WEIGHT": "",
@@ -435,12 +499,12 @@
         "QTY": "600",
         "AVG_PRICE": "1,67 zł",
         "CURRENCY": "PLN",
-        "CURRENT_PRICE": "1,09 zł",
-        "POSITION_VALUE": "654,00 zł",
+        "CURRENT_PRICE": "1,10 zł",
+        "POSITION_VALUE": "660,00 zł",
         "COST": "1 003,20 zł",
-        "P/L": "-349,20 zł",
-        "P/L_%": "-34,81%",
-        "PORTFOLIO_WEIGHT": "5,31%",
+        "P/L": "-343,20 zł",
+        "P/L_%": "-34,21%",
+        "PORTFOLIO_WEIGHT": "5,35%",
         "THESIS": "",
         "HORIZON": "",
         "MAX_WEIGHT": "",
@@ -453,12 +517,12 @@
         "QTY": "57",
         "AVG_PRICE": "12,64 zł",
         "CURRENCY": "PLN",
-        "CURRENT_PRICE": "16,82 zł",
-        "POSITION_VALUE": "958,74 zł",
+        "CURRENT_PRICE": "16,95 zł",
+        "POSITION_VALUE": "966,15 zł",
         "COST": "720,71 zł",
-        "P/L": "238,03 zł",
-        "P/L_%": "33,03%",
-        "PORTFOLIO_WEIGHT": "7,78%",
+        "P/L": "245,44 zł",
+        "P/L_%": "34,06%",
+        "PORTFOLIO_WEIGHT": "7,83%",
         "THESIS": "",
         "HORIZON": "",
         "MAX_WEIGHT": "",
@@ -476,7 +540,7 @@
         "COST": "733,80 zł",
         "P/L": "-63,36 zł",
         "P/L_%": "-8,63%",
-        "PORTFOLIO_WEIGHT": "5,44%",
+        "PORTFOLIO_WEIGHT": "5,43%",
         "THESIS": "",
         "HORIZON": "",
         "MAX_WEIGHT": "",
@@ -489,12 +553,12 @@
         "QTY": "30",
         "AVG_PRICE": "71,29 zł",
         "CURRENCY": "PLN",
-        "CURRENT_PRICE": "69,74 zł",
-        "POSITION_VALUE": "2 092,20 zł",
+        "CURRENT_PRICE": "69,64 zł",
+        "POSITION_VALUE": "2 089,20 zł",
         "COST": "2 138,70 zł",
-        "P/L": "-46,50 zł",
-        "P/L_%": "-2,17%",
-        "PORTFOLIO_WEIGHT": "16,97%",
+        "P/L": "-49,50 zł",
+        "P/L_%": "-2,31%",
+        "PORTFOLIO_WEIGHT": "16,94%",
         "THESIS": "",
         "HORIZON": "",
         "MAX_WEIGHT": "",
@@ -512,7 +576,7 @@
         "COST": "83,20 zł",
         "P/L": "-4,80 zł",
         "P/L_%": "-5,77%",
-        "PORTFOLIO_WEIGHT": "3,02%",
+        "PORTFOLIO_WEIGHT": "3,01%",
         "THESIS": "",
         "HORIZON": "",
         "MAX_WEIGHT": "",
@@ -530,7 +594,7 @@
         "COST": "940,30 zł",
         "P/L": "-33,76 zł",
         "P/L_%": "-3,59%",
-        "PORTFOLIO_WEIGHT": "34,92%",
+        "PORTFOLIO_WEIGHT": "34,84%",
         "THESIS": "",
         "HORIZON": "",
         "MAX_WEIGHT": "",
@@ -543,12 +607,12 @@
         "QTY": "2,2102",
         "AVG_PRICE": "203,60 zł",
         "CURRENCY": "PLN",
-        "CURRENT_PRICE": "215,00 zł",
-        "POSITION_VALUE": "475,19 zł",
+        "CURRENT_PRICE": "218,00 zł",
+        "POSITION_VALUE": "481,82 zł",
         "COST": "450,00 zł",
-        "P/L": "25,20 zł",
-        "P/L_%": "5,60%",
-        "PORTFOLIO_WEIGHT": "18,30%",
+        "P/L": "31,83 zł",
+        "P/L_%": "7,07%",
+        "PORTFOLIO_WEIGHT": "18,52%",
         "THESIS": "",
         "HORIZON": "",
         "MAX_WEIGHT": "",
@@ -561,12 +625,12 @@
         "QTY": "12",
         "AVG_PRICE": "71,39 zł",
         "CURRENCY": "PLN",
-        "CURRENT_PRICE": "69,74 zł",
-        "POSITION_VALUE": "836,88 zł",
+        "CURRENT_PRICE": "69,64 zł",
+        "POSITION_VALUE": "835,68 zł",
         "COST": "856,68 zł",
-        "P/L": "-19,80 zł",
-        "P/L_%": "-2,31%",
-        "PORTFOLIO_WEIGHT": "32,23%",
+        "P/L": "-21,00 zł",
+        "P/L_%": "-2,45%",
+        "PORTFOLIO_WEIGHT": "32,12%",
         "THESIS": "",
         "HORIZON": "",
         "MAX_WEIGHT": "",
@@ -584,7 +648,7 @@
         "COST": "198,00 zł",
         "P/L": "101,40 zł",
         "P/L_%": "51,21%",
-        "PORTFOLIO_WEIGHT": "11,53%",
+        "PORTFOLIO_WEIGHT": "11,51%",
         "THESIS": "",
         "HORIZON": "",
         "MAX_WEIGHT": "",
