@@ -1,8 +1,8 @@
 {
   "ok": true,
   "apiVersion": "1.4.8.8-gf-batch60-fault-isolation",
-  "snapshotAt": "2026-12-12T11:24:58.739Z",
-  "localTime": "2026-12-12 12:24:58",
+  "snapshotAt": "2026-12-12T11:54:55.981Z",
+  "localTime": "2026-12-12 12:54:55",
   "sourceSheet": "PORTFOLIO",
   "quoteTimePolicy": "quoteAt from matching PORTFOLIO timestamp or LIVE.TRADE_TIME only when quoted price matches; never snapshotAt",
   "positionChanged": false,
