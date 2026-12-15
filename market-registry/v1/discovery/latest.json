@@ -1,22 +1,226 @@
 {
   "schema_version": "1.0",
   "role": "discovery",
-  "run_id": null,
-  "as_of": null,
-  "session_date": null,
-  "status": "BOOTSTRAP",
+  "run_id": "discovery-2026-12-15T21-00-52Z",
+  "as_of": "2026-12-15T21:00:52.657Z",
+  "session_date": "2026-12-15",
+  "status": "PARTIAL",
   "previous_run_id": null,
   "coverage": {
-    "checked": null,
+    "checked": 5,
     "eligible": null,
-    "sources": [],
+    "sources": [
+      "https://gielda360.pl/komunikaty",
+      "https://businessinsider.com.pl/gielda/komunikaty-gieldowe?issuerId=PLSMLNG00010",
+      "https://www.biznesradar.pl/statystyka-sesji//1000",
+      "https://pap-mediaroom.pl/biznes-i-finanse/mostostal-zabrze-sa-532026-zawarcie-przez-konsorcjum-z-udzialem-spolki-zaleznej",
+      "https://stockd.pl/companies/mostostal-zabrze/announcements/66598-zawarcie-przez-konsorcjum-z-udzialem-spolki-zaleznej-emitenta-umowy-na",
+      "https://pap-mediaroom.pl/biznes-i-finanse/mostostal-zabrze-sa-522026-szacunkowe-wybrane-dane-finansowe-grupy-kapitalowej",
+      "https://www.money.pl/gielda/komunikaty/7361935417463873.html",
+      "https://www.bankier.pl/wiadomosc/LOKUM-DEWELOPER-S-A-Zawarcie-umowy-sprzedazy-prawa-uzytkowania-wieczystego-nieruchomosci-gruntowej-przy-ul-Robotniczej-we-Wrocawiu-9241880.html",
+      "https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/skonsolidowany-raport-kwartalny-qsr-5/",
+      "https://www.pb.pl/kio-oddalila-odwolania-budimeksu-i-trakcji-mirbud-zbuduje-drogi-do-portu-polska-za-500-mln-zl-1272270",
+      "https://www.rynekinfrastruktury.pl/wiadomosci/drogi-i-autostrady/mirbud-obronil-oferte-na-budowe-drog-do-cpk-107832.html",
+      "https://www.bankier.pl/gielda/notowania/akcje",
+      "https://gielda360.pl/notowania",
+      "https://www.bankier.pl/gielda/notowania/akcje?scroll=true&sector_id=610"
+    ],
     "limitations": [
-      "Registry initialized; no public-market run has been recorded."
+      "Manual inline first run; BOOTSTRAP, no previous public signals; market breadth read but entire ESPI/EBI and NC universe not checked; only five individual cards, no full TOP10 per category; no verified median volume and pre-event price series."
     ]
   },
-  "records": [],
+  "records": [
+    {
+      "id": "LKD-ESPI27-2026-12-15",
+      "version": 1,
+      "kind": "event",
+      "instrument": "LKD",
+      "market": "GPW",
+      "observed_at": "2026-12-15T21:00:52.657Z",
+      "published_at": "2026-12-15T15:37:00+01:00",
+      "source_urls": [
+        "https://www.money.pl/gielda/komunikaty/7361935417463873.html",
+        "https://www.bankier.pl/wiadomosc/LOKUM-DEWELOPER-S-A-Zawarcie-umowy-sprzedazy-prawa-uzytkowania-wieczystego-nieruchomosci-gruntowej-przy-ul-Robotniczej-we-Wrocawiu-9241880.html",
+        "https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/skonsolidowany-raport-kwartalny-qsr-5/",
+        "https://gielda360.pl/notowania"
+      ],
+      "classification": "ASSET_SALE_PRICE_LAG",
+      "thesis": "Sale for PLN 92.25m gross; previously announced in November. Price 25.90 (-3.36%) with low turnover PLN 32.7k. Need book value, debt and net proceeds; price reaction is hypothesis, not proof of discount.",
+      "confidence": "MEDIUM",
+      "reference": {
+        "value": 25.9,
+        "unit": "PLN",
+        "timestamp": null,
+        "status": "SINGLE_SOURCE"
+      },
+      "horizon": "1-10 sessions; 6-12 months if NAV thesis validated",
+      "decision": "PENDING",
+      "invalidation": "If book value/taxes or liabilities absorb material proceeds, or price already reflects transaction, reject price-lag thesis.",
+      "next_review": "2026-12-16",
+      "limitations": [
+        "Exact quote timestamp not extracted; gross sale not profit; low liquidity; no verified valuation."
+      ],
+      "model_assumptions": {
+        "gross_sale_pln_m": 92.25,
+        "turnover_pln": 32700,
+        "price_change_pct": -3.36
+      }
+    },
+    {
+      "id": "MSZ-ESPI53-2026-12-15",
+      "version": 1,
+      "kind": "event",
+      "instrument": "MSZ",
+      "market": "GPW",
+      "observed_at": "2026-12-15T21:00:52.657Z",
+      "published_at": "2026-12-15T15:33:00+01:00",
+      "source_urls": [
+        "https://pap-mediaroom.pl/biznes-i-finanse/mostostal-zabrze-sa-532026-zawarcie-przez-konsorcjum-z-udzialem-spolki-zaleznej",
+        "https://stockd.pl/companies/mostostal-zabrze/announcements/66598-zawarcie-przez-konsorcjum-z-udzialem-spolki-zaleznej-emitenta-umowy-na",
+        "https://pap-mediaroom.pl/biznes-i-finanse/mostostal-zabrze-sa-522026-szacunkowe-wybrane-dane-finansowe-grupy-kapitalowej",
+        "https://gielda360.pl/notowania"
+      ],
+      "classification": "CONTRACT",
+      "thesis": "Consortium PLN 51.9m net, 50% share for subsidiary, execution by Q4 2028. Approx PLN 25.95m and 1.86% of October backlog PLN 1394.6m; positive but not sufficient alone.",
+      "confidence": "MEDIUM",
+      "reference": {
+        "value": 6.21,
+        "unit": "PLN",
+        "timestamp": null,
+        "status": "SINGLE_SOURCE"
+      },
+      "horizon": "6-12 months",
+      "decision": "PASS_STANDALONE_TRADE",
+      "invalidation": "Reassess if full backlog profitability or cash conversion improves materially.",
+      "next_review": "2026-12-18",
+      "limitations": [
+        "Latest quarterly full report not verified; cost and margin unknown; price timestamp not extracted."
+      ],
+      "model_assumptions": {
+        "net_share_pln_m": 25.95,
+        "backlog_pln_m": 1394.6,
+        "share_backlog_pct": 1.86
+      }
+    },
+    {
+      "id": "MRB-KIO-2026-12-14",
+      "version": 1,
+      "kind": "event",
+      "instrument": "MRB",
+      "market": "GPW",
+      "observed_at": "2026-12-15T21:00:52.657Z",
+      "published_at": "2026-12-14T17:48:00+01:00",
+      "source_urls": [
+        "https://www.pb.pl/kio-oddalila-odwolania-budimeksu-i-trakcji-mirbud-zbuduje-drogi-do-portu-polska-za-500-mln-zl-1272270",
+        "https://www.rynekinfrastruktury.pl/wiadomosci/drogi-i-autostrady/mirbud-obronil-oferte-na-budowe-drog-do-cpk-107832.html",
+        "https://www.bankier.pl/gielda/notowania/akcje",
+        "https://gielda360.pl/notowania"
+      ],
+      "classification": "PROCUREMENT_RISK_REDUCTION",
+      "thesis": "KIO upheld choice of consortium bid PLN 507.6m. Not signed contract; possible court complaint and execution margin unresolved. Price 14.30 +4.38%.",
+      "confidence": "MEDIUM",
+      "reference": {
+        "value": 14.3,
+        "unit": "PLN",
+        "timestamp": "2026-12-15T17:03:00+01:00",
+        "status": "VERIFIED_DELAYED"
+      },
+      "horizon": "1-10 sessions; 6-12 months backlog",
+      "decision": "WATCH_CONDITIONAL",
+      "invalidation": "Complaint, no contract or unfavorable terms; no automatic bid-chasing.",
+      "next_review": "2026-12-16",
+      "limitations": [
+        "No primary KIO or issuer notice independently fetched; both price sites agree but feed independence unknown."
+      ],
+      "model_assumptions": {
+        "bid_value_pln_m": 507.6,
+        "day_return_pct": 4.38
+      }
+    },
+    {
+      "id": "ABE-PV-2026-12-15",
+      "version": 1,
+      "kind": "event",
+      "instrument": "ABE",
+      "market": "GPW",
+      "observed_at": "2026-12-15T21:00:52.657Z",
+      "published_at": null,
+      "source_urls": [
+        "https://www.biznesradar.pl/statystyka-sesji//1000",
+        "https://www.bankier.pl/gielda/notowania/akcje?scroll=true&sector_id=610"
+      ],
+      "classification": "PRICE_VOLUME_ANOMALY",
+      "thesis": "Price 142.20, +12.50%, turnover PLN 1.80m; trigger research, no confirmed fresh catalyst or 20D relative volume.",
+      "confidence": "MEDIUM",
+      "reference": {
+        "value": 142.2,
+        "unit": "PLN",
+        "timestamp": "2026-12-15T17:01:00+01:00",
+        "status": "VERIFIED_DELAYED"
+      },
+      "horizon": "1-5 sessions",
+      "decision": "PENDING_NO_CHASE",
+      "invalidation": "If price jump is not supported by new material fundamentals no momentum-only entry.",
+      "next_review": "2026-12-16",
+      "limitations": [
+        "No verified 20-session median or official fresh catalyst."
+      ],
+      "model_assumptions": {
+        "day_return_pct": 12.5,
+        "turnover_pln": 1800763
+      }
+    },
+    {
+      "id": "CMP-PV-2026-12-15",
+      "version": 1,
+      "kind": "event",
+      "instrument": "CMP",
+      "market": "GPW",
+      "observed_at": "2026-12-15T21:00:52.657Z",
+      "published_at": null,
+      "source_urls": [
+        "https://www.biznesradar.pl/statystyka-sesji//1000"
+      ],
+      "classification": "PRICE_VOLUME_ANOMALY",
+      "thesis": "Price 119.60, +10.74%, turnover PLN 29.68m, investigate earliest public signal and catalyst.",
+      "confidence": "LOW",
+      "reference": {
+        "value": 119.6,
+        "unit": "PLN",
+        "timestamp": "2026-12-15T17:04:00+01:00",
+        "status": "SINGLE_SOURCE"
+      },
+      "horizon": "1-5 sessions",
+      "decision": "PENDING_NO_CHASE",
+      "invalidation": "Reject trade if no verified catalyst and risk-adjusted entry.",
+      "next_review": "2026-12-16",
+      "limitations": [
+        "One price source; full official disclosure search not concluded; no 20D median."
+      ],
+      "model_assumptions": {
+        "day_return_pct": 10.74,
+        "turnover_pln": 29679360
+      }
+    }
+  ],
   "reviews": [],
-  "next_queue": [],
-  "rankings": [],
-  "history_path": null
+  "next_queue": [
+    "LKD: calculate net proceeds/book value and NAV",
+    "MRB: verify signed contract and appellate status",
+    "CMP and ABE: earliest primary catalyst; 20D volume",
+    "Complete GPW/NC T-2/T+2 coverage"
+  ],
+  "rankings": [
+    {
+      "category": "event priority, research not trade",
+      "record_ids": [
+        "LKD-ESPI27-2026-12-15",
+        "MRB-KIO-2026-12-14",
+        "MSZ-ESPI53-2026-12-15",
+        "CMP-PV-2026-12-15",
+        "ABE-PV-2026-12-15"
+      ]
+    }
+  ],
+  "history_path": "market-registry/v1/discovery/runs/2026-12/2026-12-15T21-00-52Z.json"
 }
