@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "role": "discovery",
+  "run_id": null,
+  "as_of": null,
+  "session_date": null,
+  "status": "BOOTSTRAP",
+  "previous_run_id": null,
+  "coverage": {
+    "checked": null,
+    "eligible": null,
+    "sources": [],
+    "limitations": [
+      "Registry initialized; no public-market run has been recorded."
+    ]
+  },
+  "records": [],
+  "reviews": [],
+  "next_queue": [],
+  "rankings": [],
+  "history_path": null
+}
