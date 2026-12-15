@@ -1,22 +1,70 @@
 {
   "schema_version": "1.0",
   "role": "market-regime",
-  "run_id": null,
-  "as_of": null,
-  "session_date": null,
-  "status": "BOOTSTRAP",
+  "run_id": "market-regime-2026-12-15T21-00-52Z",
+  "as_of": "2026-12-15T21:00:52.657Z",
+  "session_date": "2026-12-15",
+  "status": "PARTIAL",
   "previous_run_id": null,
   "coverage": {
-    "checked": null,
+    "checked": 5,
     "eligible": null,
-    "sources": [],
+    "sources": [
+      "https://www.bankier.pl/gielda/notowania/indeksy-gpw?order=chg&sort=desc",
+      "https://www.inwestinfo.pl/notowania-gpw/notowania-akcji/wszystkie/?s=data&st=desc",
+      "https://www.biznesradar.pl/statystyka-sesji//1000"
+    ],
     "limitations": [
-      "Registry initialized; no public-market run has been recorded."
+      "Manual inline first run; BOOTSTRAP; five public benchmark indices and broad breadth, macro trend series incomplete."
     ]
   },
-  "records": [],
+  "records": [
+    {
+      "id": "GPW-REGIME-2026-12-15",
+      "version": 1,
+      "kind": "regime",
+      "instrument": "GPW broad indices",
+      "market": "GPW",
+      "observed_at": "2026-12-15T21:00:52.657Z",
+      "published_at": null,
+      "source_urls": [
+        "https://www.bankier.pl/gielda/notowania/indeksy-gpw?order=chg&sort=desc",
+        "https://www.inwestinfo.pl/notowania-gpw/notowania-akcji/wszystkie/?s=data&st=desc",
+        "https://www.biznesradar.pl/statystyka-sesji//1000"
+      ],
+      "classification": "AMBER",
+      "thesis": "Sector/size divergence. WIG -0.95%, WIG20 -1.84%, mWIG40 +1.09%, sWIG80 +2.73%, NCINDEX -0.30%. Breadth 156 up/170 down/45 unchanged on 371 market-main shares, turnover PLN 4.292bn. Not broad capitulation; provisional regime only.",
+      "confidence": "MEDIUM",
+      "reference": {
+        "value": 152755.19,
+        "unit": "points",
+        "timestamp": "2026-12-15T17:15:00+01:00",
+        "status": "VERIFIED_DELAYED"
+      },
+      "horizon": "1-5 sessions",
+      "decision": "MONITOR",
+      "invalidation": "Reassess if breadth and cross-index weakness spread or if the divergence reverses.",
+      "next_review": "2026-12-16",
+      "limitations": [
+        "No verified 20/50/200d trend, credit, VIX, FX and macro regime series; no complete multi-factor state."
+      ],
+      "model_assumptions": {
+        "WIG_pct": -0.95,
+        "WIG20_pct": -1.84,
+        "mWIG40_pct": 1.09,
+        "sWIG80_pct": 2.73,
+        "NCINDEX_pct": -0.3,
+        "advancers": 156,
+        "decliners": 170,
+        "unchanged": 45,
+        "turnover_pln": 4292206183
+      }
+    }
+  ],
   "reviews": [],
-  "next_queue": [],
+  "next_queue": [
+    "Verify multi-session breadth, trend and macro risk series"
+  ],
   "rankings": [],
-  "history_path": null
+  "history_path": "market-registry/v1/market-regime/runs/2026-12/2026-12-15T21-00-52Z.json"
 }
