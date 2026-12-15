@@ -1,0 +1,417 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Public market research checkpoint v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "role",
+    "run_id",
+    "as_of",
+    "session_date",
+    "status",
+    "previous_run_id",
+    "coverage",
+    "records",
+    "reviews",
+    "next_queue"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "role": {
+      "enum": [
+        "discovery",
+        "oki",
+        "market-regime"
+      ]
+    },
+    "run_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "as_of": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "session_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "status": {
+      "enum": [
+        "BOOTSTRAP",
+        "PASS",
+        "PARTIAL",
+        "FAIL"
+      ]
+    },
+    "previous_run_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "checked",
+        "eligible",
+        "sources",
+        "limitations"
+      ],
+      "properties": {
+        "checked": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "eligible": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record"
+      }
+    },
+    "reviews": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/review"
+      }
+    },
+    "next_queue": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "rankings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "category",
+          "record_ids"
+        ],
+        "properties": {
+          "category": {
+            "type": "string"
+          },
+          "record_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "history_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "$defs": {
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "version",
+        "kind",
+        "instrument",
+        "observed_at",
+        "published_at",
+        "source_urls",
+        "classification",
+        "thesis",
+        "confidence",
+        "reference",
+        "horizon",
+        "decision",
+        "invalidation",
+        "next_review",
+        "limitations"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "kind": {
+          "enum": [
+            "event",
+            "valuation",
+            "regime"
+          ]
+        },
+        "instrument": {
+          "type": "string"
+        },
+        "isin": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "market": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "observed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "published_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "source_urls": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "classification": {
+          "type": "string"
+        },
+        "thesis": {
+          "type": "string"
+        },
+        "confidence": {
+          "enum": [
+            "HIGH",
+            "MEDIUM",
+            "LOW",
+            "UNKNOWN"
+          ]
+        },
+        "reference": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "unit": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "timestamp": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "status": {
+              "enum": [
+                "VERIFIED_EOD",
+                "VERIFIED_DELAYED",
+                "SINGLE_SOURCE",
+                "STALE",
+                "CONFLICT",
+                "UNKNOWN"
+              ]
+            }
+          }
+        },
+        "horizon": {
+          "type": "string"
+        },
+        "decision": {
+          "type": "string"
+        },
+        "max_price": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "model_assumptions": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          }
+        },
+        "scenarios": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "total_return_pct"
+            ],
+            "properties": {
+              "name": {
+                "enum": [
+                  "bear",
+                  "base",
+                  "bull",
+                  "stress"
+                ]
+              },
+              "total_return_pct": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "target_price": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "probability_pct": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100
+              }
+            }
+          }
+        },
+        "expected_return_pct": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "invalidation": {
+          "type": "string"
+        },
+        "next_review": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_id",
+        "original_run_id",
+        "review_date",
+        "status",
+        "source_urls",
+        "reason"
+      ],
+      "properties": {
+        "record_id": {
+          "type": "string"
+        },
+        "original_run_id": {
+          "type": "string"
+        },
+        "review_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "status": {
+          "enum": [
+            "PENDING",
+            "VALIDATED",
+            "INVALIDATED",
+            "MATURED",
+            "MISS",
+            "UNKNOWN"
+          ]
+        },
+        "market_return_pct": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "benchmark_return_pct": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "model_return_pct": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "source_urls": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "reason": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
