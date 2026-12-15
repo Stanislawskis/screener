@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0",
+  "role": "oki",
+  "run_id": "oki-2026-12-15T21-00-52Z",
+  "as_of": "2026-12-15T21:00:52.657Z",
+  "session_date": "2026-12-15",
+  "status": "PARTIAL",
+  "previous_run_id": null,
+  "coverage": {
+    "checked": 2,
+    "eligible": null,
+    "sources": [
+      "https://www.action.pl/pl/aktualnosci/ACTION-SA-publikuje-rekordowe-wyniki-III-kwartalu-2026",
+      "https://www.bankier.pl/wiadomosc/ACTION-S-A-Wyniki-finansowe-QSr-3-2026-9236593.html",
+      "https://financialfilings.com/filings/action-sa/annual-report-esef/2026/48000023/",
+      "https://financialfilings.com/filings/ab-sa/interim-quarterly-report/2026/57640049/",
+      "https://pap-mediaroom.pl/biznes-i-finanse/ab-sa-252026-terminy-przekazywania-przez-spolke-raportow-okresowych-w-roku",
+      "https://www.bankier.pl/gielda/notowania/akcje?scroll=true&sector_id=610",
+      "https://www.biznesradar.pl/statystyka-sesji//1000",
+      "https://gielda360.pl/notowania"
+    ],
+    "limitations": [
+      "Manual inline first run; BOOTSTRAP; only two independent sector valuations; not whole public research universe; incomplete debt/FCF bridge and price-only scenarios; no full ranking, EV not assigned."
+    ]
+  },
+  "records": [
+    {
+      "id": "ACT-VALUATION-2026-12-15",
+      "version": 1,
+      "kind": "valuation",
+      "instrument": "ACT",
+      "market": "GPW",
+      "observed_at": "2026-12-15T21:00:52.657Z",
+      "published_at": null,
+      "source_urls": [
+        "https://www.action.pl/pl/aktualnosci/ACTION-SA-publikuje-rekordowe-wyniki-III-kwartalu-2026",
+        "https://www.bankier.pl/wiadomosc/ACTION-S-A-Wyniki-finansowe-QSr-3-2026-9236593.html",
+        "https://financialfilings.com/filings/action-sa/annual-report-esef/2026/48000023/",
+        "https://www.bankier.pl/gielda/notowania/akcje?scroll=true&sector_id=610",
+        "https://gielda360.pl/notowania"
+      ],
+      "classification": "QUALITY_GROWTH_VALUATION",
+      "thesis": "Public sector comparison: 9M EPS 4.64, OCF 84.23m, net income 64.96m; Q3 net 35.75m; FY2025 net 45.72m. Scenarios for normalized FY2027 EPS based on margin persistence uncertainty; not a forecast or personalized recommendation.",
+      "confidence": "MEDIUM",
+      "reference": {
+        "value": 60.4,
+        "unit": "PLN",
+        "timestamp": "2026-12-15T17:03:00+01:00",
+        "status": "VERIFIED_DELAYED"
+      },
+      "horizon": "6-12 months",
+      "decision": "WATCH_CONDITIONAL",
+      "invalidation": "Normalized EPS below 6, working-capital deterioration, margin normalization or adverse report; re-evaluate valuation.",
+      "next_review": "2026-12-18",
+      "limitations": [
+        "Scenario PE assumptions not peer-validated; no full net debt/FCF bridge or dividend forecast; returns price-only with zero assumed distributions, not net TSR; no probabilities."
+      ],
+      "max_price": 57.39,
+      "model_assumptions": {
+        "eps_bear": 4.5,
+        "eps_base": 6,
+        "eps_bull": 7.5,
+        "pe_bear": 8,
+        "pe_base": 11,
+        "pe_bull": 13,
+        "required_base_price_return_pct": 15,
+        "dividend_assumed_pln": 0,
+        "ocf_9m_pln_m": 84.232,
+        "net_9m_pln_m": 64.958,
+        "eps_9m": 4.64,
+        "base_max_price_note": "66/1.15 only; not actionable without valuation validation"
+      },
+      "scenarios": [
+        {
+          "name": "bear",
+          "target_price": 36,
+          "total_return_pct": -40.4,
+          "probability_pct": null
+        },
+        {
+          "name": "base",
+          "target_price": 66,
+          "total_return_pct": 9.27,
+          "probability_pct": null
+        },
+        {
+          "name": "bull",
+          "target_price": 97.5,
+          "total_return_pct": 61.42,
+          "probability_pct": null
+        }
+      ],
+      "expected_return_pct": null
+    },
+    {
+      "id": "ABE-VALUATION-2026-12-15",
+      "version": 1,
+      "kind": "valuation",
+      "instrument": "ABE",
+      "market": "GPW",
+      "observed_at": "2026-12-15T21:00:52.657Z",
+      "published_at": null,
+      "source_urls": [
+        "https://financialfilings.com/filings/ab-sa/interim-quarterly-report/2026/57640049/",
+        "https://pap-mediaroom.pl/biznes-i-finanse/ab-sa-252026-terminy-przekazywania-przez-spolke-raportow-okresowych-w-roku",
+        "https://www.bankier.pl/gielda/notowania/akcje?scroll=true&sector_id=610",
+        "https://www.biznesradar.pl/statystyka-sesji//1000"
+      ],
+      "classification": "QUALITY_CASH_CONVERSION_RISK",
+      "thesis": "9M FY2025/26 net 191.12m (+41.4%), EPS 12.19 and OCF -332.72m vs +113.82m. Price rose 12.5%; material working capital and latest FY report pending. Independent public comparative scenarios, not a forecast.",
+      "confidence": "MEDIUM",
+      "reference": {
+        "value": 142.2,
+        "unit": "PLN",
+        "timestamp": "2026-12-15T17:01:00+01:00",
+        "status": "VERIFIED_DELAYED"
+      },
+      "horizon": "6-12 months",
+      "decision": "WATCH_CASH_CONVERSION",
+      "invalidation": "Require FY updated earnings and OCF explanation; avoid mechanical valuation on quarterly earnings.",
+      "next_review": "2026-12-18",
+      "limitations": [
+        "FY2025/26 final data not verified, ratios scenario assumptions, no current net debt or dividend forecast; price-only return; probabilities not assigned."
+      ],
+      "max_price": 130.43,
+      "model_assumptions": {
+        "eps_bear": 12,
+        "eps_base": 15,
+        "eps_bull": 18,
+        "pe_bear": 8,
+        "pe_base": 10,
+        "pe_bull": 12,
+        "required_base_price_return_pct": 15,
+        "dividend_assumed_pln": 0,
+        "ocf_9m_pln_m": -332.721,
+        "eps_9m": 12.19,
+        "base_max_price_note": "150/1.15 theoretical only"
+      },
+      "scenarios": [
+        {
+          "name": "bear",
+          "target_price": 96,
+          "total_return_pct": -32.49,
+          "probability_pct": null
+        },
+        {
+          "name": "base",
+          "target_price": 150,
+          "total_return_pct": 5.49,
+          "probability_pct": null
+        },
+        {
+          "name": "bull",
+          "target_price": 216,
+          "total_return_pct": 51.9,
+          "probability_pct": null
+        }
+      ],
+      "expected_return_pct": null
+    }
+  ],
+  "reviews": [],
+  "next_queue": [
+    "ACT: verify full Q4 drivers and normalized FCF",
+    "ABE: verify FY report and working-capital release",
+    "Continue broad value/quality/dividend/growth candidates, compare multiple and FCF yields"
+  ],
+  "rankings": [
+    {
+      "category": "sector model research priority",
+      "record_ids": [
+        "ACT-VALUATION-2026-12-15",
+        "ABE-VALUATION-2026-12-15"
+      ]
+    }
+  ],
+  "history_path": "market-registry/v1/oki/runs/2026-12/2026-12-15T21-00-52Z.json"
+}
