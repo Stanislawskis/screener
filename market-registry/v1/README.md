@@ -16,3 +16,6 @@ This repository is PUBLIC. Never commit user screenshots, chats, names, account 
 Public research/model signal returns only; no personalized shadow portfolio. Account benchmarks and actual allocations are exclusively private chat/task context.
 ## Initial state
 BOOTSTRAP files deliberately empty. No historical signal or run is synthesized. Schema version 1.0.
+
+## Supplemental EOD report intake (added 15.12.2026)
+The optional, manually processed public GPW session-report research summary is an explicit exception to the preceding prohibition on using GitHub for market-data input: read-only eod/latest.json and necessary eod/sessions/ history, according to eod/README.md and eod/schema.json. This is a separate derived EOD research dataset, not a bulk quote archive, private feed or live source. Independent source verification, privacy and the original three role checkpoint schemas and ownership remain mandatory. No scheduled task may write the EOD directory; the chat handling the upload is the sole writer. Missing/stale EOD is not a blocker. Do not copy entire reports or redistribute source datasets without a separately confirmed compatible publication scope.
