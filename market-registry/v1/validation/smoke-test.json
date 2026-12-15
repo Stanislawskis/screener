@@ -1,0 +1,7 @@
+{
+  "type": "integration_smoke_test",
+  "scope": "public registry only; not a market run",
+  "date": "2026-12-15",
+  "phase": "created",
+  "private_data": false
+}
