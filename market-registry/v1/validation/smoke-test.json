@@ -2,6 +2,7 @@
   "type": "integration_smoke_test",
   "scope": "public registry only; not a market run",
   "date": "2026-12-15",
-  "phase": "created",
-  "private_data": false
+  "phase": "updated",
+  "private_data": false,
+  "previous_blob_sha": "f750a0ad5ba0593d57c47324dfdf0fc91df4338d"
 }
